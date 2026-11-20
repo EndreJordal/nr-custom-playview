@@ -10346,7 +10346,7 @@ const STRATAGEM_DATABASE = {
       rules: {
         when: "Start of the Fight phase.",
         target: "One friendly engaged THOUSAND SONS PSYKER unit.",
-        effect: "Start of the Fight phase. One friendly engaged Thousand Sons Psyker unit. Select one enemy unit engaged with your unit. Roll six D6: For each 4+, that enemy unit suffers 1 mortal wound.",
+        effect: "Select one enemy unit **engaged** with your unit. Roll six D6: For each 4+, that enemy unit suffers 1 mortal wound.",
       },
     },
     {
