@@ -4044,7 +4044,7 @@ const STRATAGEM_DATABASE = {
       rules: {
         when: "Your opponent’s Movement phase, when an enemy unit (excluding **MONSTER** and **VEHICLES**) is selected to Fall Back.",
         target: "One HERETIC ASTARTES DAEMON VEHICLE or Vashtorr the Arkifane unit from your army that is within Engagement Range of that enemy unit.",
-        effect: "Until the end of the phase, each time an enemy unit (excluding **MONSTERS** and **VEHICLES**) that is within Engagement Range of your unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, of that enemy unit is Battle-shocked, substract 1 from each of those tests.",
+        effect: "Until the end of the phase, each time an enemy unit (excluding **MONSTERS** and **VEHICLES**) that is within Engagement Range of your unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, substract 1 from each of those tests.",
       },
     },
   ],
