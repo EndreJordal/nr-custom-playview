@@ -1143,7 +1143,7 @@ const STRATAGEM_DATABASE = {
     },
     {
       name: "PARTING THE VEIL",
-      cp: "2 CP",
+      cp: "1 CP",
       rules: {
         when: "Fight phase, just after an enemy unit has selected its targets.",
         target: "One Ynnari unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
@@ -4467,7 +4467,7 @@ const STRATAGEM_DATABASE = {
       rules: {
         when: "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
         target: "One Death Guard unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly Poxwalkers unit within 3\" of your unit and visible to both your unit and the attacking unit.",
-        effect: "Until the end of the phase, each time you would allocate an attack to a model in your **DEATH** **GUARD** unit, if your **POXWALKERS** unit is visible to the attacking model and is an eligible target for that attack, no saving throw is made for that attack; instead a number of **POXWALKERS** from your **POXWALKERS** unit equal to the Damage characteristic of that attack are destroyed.",
+        effect: "When an enemy unit is making attacks, at the end of the Wound Rolls step, if those attacks target that **DEATH** **GUARD** unit and if your **POXWALKERS** unit is **visible** to the attacking unit, your opponent does the following:<br><br>• Select one wound.<br>• End the attack sequence for that wound.<br>• A number of models in your **POXWALKERS** unit equal to that attack’s **D** are destroyed.Your opponent repeats these steps until there are no wounds to resolve, or until your **POXWALKERS** unit is **destroyed** (whichever happens first). When your **POXWALKERS** unit is **destroyed**, the attack sequence continues for any remaining attacks.",
       },
     },
   ],
@@ -4659,12 +4659,12 @@ const STRATAGEM_DATABASE = {
       },
     },
     {
-      name: "ACROBATIC DISPLAY",
+      name: "ARCHDISRUPTOR DARTS",
       cp: "1 CP",
       rules: {
-        when: "Your opponent’s Shooting phase, when an enemy unit targets a friendly WYCH CULT unit.",
+        when: "Your Charge phase, when a friendly WYCH CULT unit ends a charge move.",
         target: "That **WYCH** **CULT** unit.",
-        effect: "Your unit has 5+ InSv.",
+        effect: "Select one enemy **MONSTER**/**VEHICLE** unit engaged with your unit and roll six D6:<br><br>• For each 4+, that enemy unit suffers 1 mortal wound.",
       },
     },
   ],
@@ -4704,7 +4704,7 @@ const STRATAGEM_DATABASE = {
       rules: {
         when: "Fight phase, just after an enemy unit has selected its targets.",
         target: "One Kabal or Blades for Hire unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly Drukhari unit (excluding Vehicles).",
-        effect: "Until the end of the phase, each time you would allocate an attack to a model in your **KABAL** or **BLADES** **FOR** **HIRE** unit, if your **DRUKHARI** unit is within Engagement Range of the attacking model, no saving throw is made for that attack; instead, your **DRUKHARI** unit suffers a number of mortal wounds equal to the Damage characteristic of that attack.",
+        effect: "When an enemy unit is making attacks, at the end of the Wound Rolls step, if those attacks target that **KABAL** or **BLADES** **FOR** **HIRE** unit and if your **DRUKHARI** unit is engaged with the attacking unit, your opponent does the following:<br><br>• Select one wound.<br>• End the attack sequence for that wound.<br>• Your **DRUKHARI** unit suffers a number of mortal wounds equal to that attack’s **D**.Your opponent repeats these steps until there are no wounds to resolve, or until your **DRUKHARI** unit is destroyed (whichever happens first). When your **DRUKHARI** unit is **destroyed**, the attack sequence continues for any remaining attacks.",
       },
     },
     {
@@ -4979,12 +4979,12 @@ const STRATAGEM_DATABASE = {
   ],
   "Tools of Torment": [
     {
-      name: "SALTING THE WOUND",
+      name: "SACRIFICIAL SLOUGHSKIN",
       cp: "1 CP",
       rules: {
-        when: "Fight phase, when a friendly CRONOS/TALOS unit is selected to fight.",
-        target: "That **CRONOS/TALOS** unit.",
-        effect: "Your unit’s attacks that target a battle-shocked unit have [DEVASTATING WOUNDS].",
+        when: "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly HAEMONCULUS COVENS unit.",
+        target: "That **HAEMONCULUS** **COVENS** unit.",
+        effect: "Attacks that target your unit have -1 **AP** until that enemy unit has attacked.",
       },
     },
     {
@@ -5002,7 +5002,7 @@ const STRATAGEM_DATABASE = {
       rules: {
         when: "Your Movement phase, when a friendly HAEMONCULUS COVENS unit is selected to make a fall-back move.",
         target: "That **HAEMONCULUS** **COVENS** unit.",
-        effect: "That move does not prevent your unit from being eligible to declare a charge.",
+        effect: "That move does not prevent your unit from being eligible to shoot and eligible to declare a charge.",
       },
     },
   ],
@@ -5694,11 +5694,11 @@ const STRATAGEM_DATABASE = {
     },
     {
       name: "PRIMED AND READIED",
-      cp: "2 CP",
+      cp: "1 CP",
       rules: {
-        when: "Your Shooting phase or the Fight phase.",
-        target: "One **GENESTEALER** **CULTS** units from your army that has not been selected to shoot or fight this phase.",
-        effect: "Until the end of the phase, each time a model in your unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+, instead of only a 6.",
+        when: "Your Shooting phase or the Fight phase, when a friendly **GENESTEALER** **CULTS** unit is selected to attack.",
+        target: "That **GENESTEALER** **CULTS** unit.",
+        effect: "Your unit’s attacks have +1 **S**.",
       },
     },
     {
@@ -5761,9 +5761,9 @@ const STRATAGEM_DATABASE = {
       name: "CLOSE-RANGE SHOOT-OUT",
       cp: "1 CP",
       rules: {
-        when: "Your Shooting phase.",
-        target: "One Genestealer Cults Mounted or Genestealer Cults Vehicle unit from your army that has not been selected to shoot this phase.",
-        effect: "Until the end of the phase, ranged weapons equipped by models in your unit have the [LETHAL HITS] ability while targeting an enemy unit within 18\".",
+        when: "Your Shooting phase, when a friendly GENESTEALER CULTS MOUNTED/VEHICLE unit is selected to shoot.",
+        target: "That **GENESTEALER** **CULTS** **MOUNTED**/**VEHICLE** unit.",
+        effect: "Your unit’s ranged attacks that target an enemy unit within 18\" have:<br><br>• [LETHAL HITS].<br>• [SUSTAINED HITS 1].",
       },
     },
     {
@@ -8199,7 +8199,7 @@ const STRATAGEM_DATABASE = {
       rules: {
         when: "Start of your Shooting phase or the start of the Fight phase.",
         target: "One Titanic Chaos Knights unit from your army, and up to two friendly War Dog units, that have not been selected to shoot or fight this phase.",
-        effect: "Select one enemy unit that is an eligible target for each of those **CHAOS** **KNIGHTS** units. Until the end of the phase, each time one of those Chaos Knights units is selected to shoot or fight, if that enemy unit is an eligible target, you can only select that enemy unit as the target for all of those attacks and those attacks have the [SUSTAINED HITS 1] ability.",
+        effect: "Select one enemy unit that is an eligible target for each of those **CHAOS** **KNIGHTS** units. Until the end of the phase, each time one of those **CHAOS** **KNIGHTS** units is selected to shoot or fight, attacks that target that enemy unit have [SUSTAINED HITS 1].",
       },
     },
     {
@@ -8216,8 +8216,8 @@ const STRATAGEM_DATABASE = {
       cp: "1 CP",
       rules: {
         when: "Start of your Movement phase.",
-        target: "One Titanic Chaos Knights unit from your army and up to three friendly War Dog units within 6\" of that Titanic Chaos Knights unit.",
-        effect: "Until the end of the phase, each time one of those War Dog units makes a Normal, Advance or Fall Back move, its models can move through models and terrain features. When doing so, they can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
+        target: "One Titanic Chaos Knights unit from your army and up to three friendly War Dog units within 9\" of that **TITANIC** **CHAOS** **KNIGHTS** unit.",
+        effect: "Your **WAR** **DOG** units have MOBILE.",
       },
     },
     {
@@ -8411,15 +8411,6 @@ const STRATAGEM_DATABASE = {
   ],
   "Lords of Dread": [
     {
-      name: "CLAIMED FOR THE DARK GODS",
-      cp: "1 CP",
-      rules: {
-        when: "Start of your Command phase.",
-        target: "One Chaos Knights Character unit from your army that is within range of one or more objective markers you control.",
-        effect: "Select one of those objective markers. That objective marker remains under your control, with a Level of Control of 5 (unless it would otherwise be higher), until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
-      },
-    },
-    {
       name: "SPITEFUL DEMISE",
       cp: "1 CP",
       rules: {
@@ -8453,6 +8444,15 @@ const STRATAGEM_DATABASE = {
         when: "Fight phase, just before a Chaos Knights Character unit from your army consolidates.",
         target: "That **CHAOS** **KNIGHTS** **CHARACTER** unit.",
         effect: "Until the end of the phase, each time your unit Consolidates, models in it can move an additional 3\" as long as your unit can end that move within Engagement Range of one or more enemy units.",
+      },
+    },
+    {
+      name: "CLAIMED FOR THE DARK GODS",
+      cp: "1 CP",
+      rules: {
+        when: "End of your Movement phase.",
+        target: "One Chaos Knights Character unit from your army that is within range of one or more objective markers you control.",
+        effect: "Select one of those objective markers. That objective marker remains under your control, with a Level of Control of 5 (unless it would otherwise be higher), until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
       },
     },
     {
