@@ -6560,20 +6560,20 @@ const STRATAGEM_DATABASE = {
   "Hearthfyre Arsenal": [
     {
       name: "UNWAVERING ACCURACY",
-      cp: "2 CP",
+      cp: "1 CP",
       rules: {
-        when: "Your Shooting phase.",
-        target: "One Brôkhyr Thunderkyn unit from your army that has not been selected to shoot this phase.",
-        effect: "Until the end of the phase, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack’s Ballistic Skill characteristic; the Hit roll; the Wound roll; that attack’s Armour Penetration characteristic.",
+        when: "Your Shooting phase, when a friendly BRÔKHYR/IRONKIN STEELJACKS unit is selected to shoot.",
+        target: "That **BRÔKHYR**/**IRONKIN** **STEELJACKS** unit.",
+        effect: "Your unit’s attacks can ignore modifiers to:<br><br>• **BS**.<br>• Hit rolls.<br>• If you spend 1YP, wound rolls.",
       },
     },
     {
       name: "FIRST CONCERN",
       cp: "1 CP",
       rules: {
-        when: "Your Shooting phase, just after a Brôkhyr, Ironkin Steeljacks or Arkanyst Evaluator unit from your army has shot.",
-        target: "That **BRÔKHYR**, **IRONKIN** **STEELJACKS** or **ARKANYST** **EVALUATOR** unit.",
-        effect: "If your unit Remained Stationary in your Movement phase this turn, it can make a Normal move.",
+        when: "Your Shooting phase, when a friendly BRÔKHYR/IRONKIN STEELJACKS unit has shot.",
+        target: "That **BRÔKHYR**/**IRONKIN** **STEELJACKS** unit.",
+        effect: "• If your unit is unengaged, your unit can make a normal move of up to 5\", and must end that move within range of an objective.<br>• Your unit is not eligible to declare a charge or embark within a TRANSPORT until the end of the turn.",
       },
     },
     {
@@ -6804,9 +6804,9 @@ const STRATAGEM_DATABASE = {
       name: "DISPERSED FORMATION",
       cp: "1 CP",
       rules: {
-        when: "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
-        target: "One Leagues of Votann Infantry or Leagues of Votann Mounted unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-        effect: "Until the end of the phase, your unit has the Stealth ability and each time a ranged attack targets your unit, models in your unit have the Benefit of Cover against that attack.",
+        when: "Your Shooting phase,when a friendly **LEAGUES** **OF** **VOTANN** unit has shot.",
+        target: "That **LEAGUES** **OF** **VOTANN** unit.",
+        effect: "Those attacks do not prevent your unit from being eligible to start an action.",
       },
     },
   ],
@@ -10702,9 +10702,9 @@ const STRATAGEM_DATABASE = {
       name: "UNTRAMMELLED FEROCITY",
       cp: "1 CP",
       rules: {
-        when: "Your Movement phase.",
-        target: "One Tyranids Monster unit from your army that has not been selected to move this phase.",
-        effect: "Until the end of the phase, each time a model in your unit makes a Normal, Advance or Fall Back move, it can move through models (excluding **TITANIC** models) and sections of terrain features that are 4\" or less in height. When doing so: <br><br>• It can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them. <br>• It can also move through sections of terrain features that are more than 4\" in height, but if it does, after its unit has moved, roll one D6: on a 1, your unit is Battle-shocked.",
+        when: "Your Movement/Charge phase, when a friendly TYRANIDS MONSTER unit is selected to move or declares a charge.",
+        target: "That **TYRANIDS** **MONSTER** unit.",
+        effect: "Your unit has MOBILE.",
       },
     },
     {
@@ -10717,12 +10717,12 @@ const STRATAGEM_DATABASE = {
       },
     },
     {
-      name: "MASSIVE IMPACT",
-      cp: "1 CP",
+      name: "SUBDERMAL CYSTS",
+      cp: "2 CP",
       rules: {
-        when: "Your Charge phase, just after a Tyranids Monster model from your army ends a Charge move.",
-        target: "That **TYRANIDS** **MONSTER** model.",
-        effect: "Select one enemy unit within Engagement Range of your model and roll six D6: for each 4+, that enemy unit suffers 1 mortal wound.",
+        when: "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TYRANIDS MONSTER unit.",
+        target: "That **TYRANIDS** **MONSTER** unit.",
+        effect: "Attacks that target your unit have -1 **D** until that enemy unit has attacked.",
       },
     },
   ],
@@ -11333,7 +11333,7 @@ const STRATAGEM_DATABASE = {
       rules: {
         when: "Your Command phase.",
         target: "One World Eaters unit from your army.",
-        effect: "Select one friendly Blood Legions unit within 6\" of your unit. One destroyed Mounted model, up to D3 destroyed Beast models, or up to D6 destroyed Infantry models are returned to that **BLOOD** **LEGIONS** unit with their full wounds remaining.<br><br>**Restrictions:** This Stratagem cannot be used to return destroyed Character models to Attached units.",
+        effect: "Select one friendly BLOOD LEGIONS unit within 6\" of your unit. One destroyed BLOODCRUSHERS model, up to D3 destroyed FLESH HOUNDS models, or up to D6 destroyed BLOODLETTERS models are returned to that **BLOOD** **LEGIONS** unit with their full wounds remaining.<br><br>**Restrictions:** This **stratagem** cannot be used to return destroyed Character models to Attached units.",
       },
     },
     {
