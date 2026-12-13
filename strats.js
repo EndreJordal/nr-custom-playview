@@ -364,7 +364,7 @@ const STRATAGEM_DATABASE = {
       rules: {
         when: "Your Command phase.",
         target: "One friendly Adeptus Custodes Terminator unit that has 2+ models.",
-        effect: "Your unit is split into separate units, each containing one model. These new units each have a starting strength of 1.",
+        effect: "One model remains in your unit (that model must be a **CHARACTER** model if your unit is an **attached** unit), and the remaining models in your unit are split into separate new units, each containing one model. These units (including your original unit) each have a **starting strength** of 1. Any ‘once per battle’ abilities your original unit has already used cannot be used again by the new units.<br><br>^^The new units do not have any of the persisting effects of your original unit (e.g. if your unit was selected as an enemy Blade Champion’s **mark**, only your original unit is that unit's **mark**). Models from your original unit that had lost any wounds do not regain any lost wounds, models with **enhancements** still have those **enhancements**, and if one of those models was your WARLORD, that model is still your **WARLORD**.^^",
       },
     },
     {
@@ -3536,7 +3536,7 @@ const STRATAGEM_DATABASE = {
       name: "SCRAMBLED COORDINATES",
       cp: "1 CP",
       rules: {
-        when: "Start of the Reinforcements step of your opponent’s Movement phase.",
+        when: "Start of your opponent’s Movement phase.",
         target: "One **HERETIC** **ASTARTES** unit from your army.",
         effect: "Until the end of the phase, enemy units that are set up on the battlefield from Reserves cannot be set up within 12\" horizontally of your unit.",
       },
@@ -3679,7 +3679,7 @@ const STRATAGEM_DATABASE = {
       rules: {
         when: "Start of your opponents Charge phase.",
         target: "One **HERETIC** **ASTARTES** unit from your army.",
-        effect: "Until the end of the phase, each time an enemy unit selects your unit as a target of a charge, subtract 2 from the Charge roll (this is not cumulative with any other negative modifiers to that Charge roll).",
+        effect: "Until the end of the phase, each time an enemy unit selects your unit as a target of a charge, subtract 1 from the Charge roll (this is not cumulative with any other negative modifiers to that Charge roll).",
       },
     },
   ],
@@ -7639,8 +7639,8 @@ const STRATAGEM_DATABASE = {
       cp: "1 CP",
       rules: {
         when: "Your opponent’s Shooting phase, when an enemy unit targets a friendly Orks Infantry unit (excluding Gretchin units).",
-        target: "One friendly Gretchin unit within 3\" of that **ORKS** **INFANTRY** unit.",
-        effect: "When a hit roll for that enemy unit’s ranged attacks that target that **ORKS** unit results in a hit, if a model in your **GRETCHIN** unit is on the battlefield, end the attack sequence for that attack and your **GRETCHIN** unit suffers 1 mortal wound.",
+        target: "One friendly **GRETCHIN** unit within 3\" of that **ORKS** **INFANTRY** unit.",
+        effect: "When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that **ORKS** **INFANTRY** unit, your opponent does the following:<br><br>• Select one hit.<br>• End the attack sequence for that hit.<br>• Your **GRETCHIN** unit suffers one **mortal wound**.Your opponent repeats these steps until there are no hits to resolve, or until your **GRETCHIN** unit is **destroyed** (whichever happens first). When your **GRETCHIN** unit is **destroyed**, the attack sequence continues for any remaining hits.",
       },
     },
   ],
@@ -7772,9 +7772,9 @@ const STRATAGEM_DATABASE = {
       name: "GRAB IT",
       cp: "1 CP",
       rules: {
-        when: "Your Shooting phase, when a friendly unengaged Breaka Boyz/Flash Gitz/Tankbustas unit has shot.",
-        target: "That **BREAKA** **BOYZ**/**FLASH** **GITZ**/**TANKBUSTAS** unit.",
-        effect: "• Your unit can make a normal move of up to 6\", and must end that move within range of an objective.<br>• Your unit is not eligible to declare a charge until the end of the turn.",
+        when: "Your Shooting phase, when a friendly **unengaged** Breaka Boyz/Flash Gitz/Tankbustas unit has shot.",
+        target: "That Breaka **BOYZ**/**FLASH** **GITZ**/**TANKBUSTAS** unit.",
+        effect: "• Your unit can make a **normal move** of up to 6\", and must end that move within range of an **objective**.<br>• Your unit is not **eligible to declare a charge** or embark within a Transport until the end of the turn.",
       },
     },
     {
@@ -9279,7 +9279,7 @@ const STRATAGEM_DATABASE = {
       rules: {
         when: "Your Shooting phase or the Fight phase when a friendly **ADEPTUS** **ASTARTES** unit is selected to attack.",
         target: "That **ADEPTUS** **ASTARTES** unit.",
-        effect: "• If your unit is a **VEHICLE** unit, have +1 to wound rolls.",
+        effect: "Your unit’s attacks have [SUSTAINED HITS 1].",
       },
     },
     {
@@ -9905,14 +9905,14 @@ const STRATAGEM_DATABASE = {
       rules: {
         when: "Your Shooting phase or the Fight phase, when a friendly KROOT/VESPID STINGWINGS unit is selected to attack.",
         target: "That **KROOT/VESPID** **STINGWINGS** unit.",
-        effect: "Your unit’s attacks have +1 **AP**.",
+        effect: "Your unit’s attacks have +1 **AP** and **S**.",
       },
     },
     {
       name: "ALIEN EXPERTISE",
       cp: "1 CP",
       rules: {
-        when: "Your Movement phase, when a friendly KROOT/VESPID STINGWINGS unit is selected to make an advance move.",
+        when: "Your Movement phase, when a friendly KROOT/VESPID STINGWINGS unit ends an advance move.",
         target: "That **KROOT/VESPID** **STINGWINGS** unit.",
         effect: "That move does not prevent your unit from being eligible to declare a charge.",
       },
@@ -9979,9 +9979,9 @@ const STRATAGEM_DATABASE = {
       name: "PHOTON GRENADES",
       cp: "1 CP",
       rules: {
-        when: "Your opponent's charge phase, just after an enemy unit has selected its charge target.",
+        when: "Your opponent’s charge phase, just after an enemy unit has selected its charge target.",
         target: "One T’AU EMPIRE GRENADES unit from your army that was selected as one of the targets of that charge.",
-        effect: "That enemy unit must immediately take a Battle-shock test, and until the end of the phase, subtract 2 from Charge rolls made for that enemy unit.<br><br>**Restrictions:** You cannot target a unit that is within Engagement Range of one or more enemy units.",
+        effect: "That enemy unit must immediately take a Battle-shock test, and until the end of the phase, subtract 1 from Charge rolls made for that enemy unit.<br><br>**Restrictions:** You cannot target a unit that is within Engagement Range of one or more enemy units.",
       },
     },
     {
