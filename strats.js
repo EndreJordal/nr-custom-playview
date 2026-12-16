@@ -9388,7 +9388,7 @@ const STRATAGEM_DATABASE = {
   ],
   "Saga of the Beastslayer": [
     {
-      name: "UNBRIDLED FEROICITY",
+      name: "UNBRIDLED FEROCITY",
       cp: "1 CP",
       rules: {
         when: "Fight phase, when a friendly Blood Claws/Thunderwolf Cavalry/Wulfen unit is selected to fight.",
